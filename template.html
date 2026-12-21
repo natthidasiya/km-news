@@ -290,6 +290,22 @@ footer .q{margin-top:6px;font:600 24px Caveat,cursive;letter-spacing:0;color:#2c
 <div class="hero"><div class="intro"><div><h1>KM Next+</h1><p>สรุปเทรนด์ KM จากทั่วโลกทุกสัปดาห์</p></div><span class="upd" id="upd"></span></div></div>
 
 <main class="wrap">
+ <section class="weekly-clip">
+  <div class="weekly-clip__frame">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/qXz3wvl4LI0?rel=0&modestbranding=1"
+      title="KM Weekly News"
+      loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+</section>
+
+<style>
+.weekly-clip { max-width: 960px; margin: 0 auto 2rem; }
+.weekly-clip__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; }
+.weekly-clip__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
  <div class="duo">
   <section class="panel" data-p="WORLD"><div class="ph"><h2>🌎 KM Around the World<small>Global Cases + Benchmark + Trends</small></h2><span class="count"></span><button class="seeall" data-open="WORLD">ดูทั้งหมด</button><button class="nav prev" aria-label="ก่อนหน้า">‹</button><button class="nav next" aria-label="ถัดไป">›</button></div><div class="bar"><i></i></div><div class="track"></div><div class="dots"></div></section>
   <section class="panel" data-p="FUTURE"><div class="ph"><h2>🤖 Future of KM<small>AI × Knowledge × Work</small></h2><span class="count"></span><button class="seeall" data-open="FUTURE">ดูทั้งหมด</button><button class="nav prev" aria-label="ก่อนหน้า">‹</button><button class="nav next" aria-label="ถัดไป">›</button></div><div class="bar"><i></i></div><div class="track"></div><div class="dots"></div></section>
